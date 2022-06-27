@@ -1,1 +1,1 @@
-[Archive](http://wiki.lifesciencedb.jp/mw/SPARQLthon)
+[SPARQLthon - Archive](http://wiki.lifesciencedb.jp/mw/SPARQLthon)
