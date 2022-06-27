@@ -2,8 +2,8 @@
 
 ## TOC
 
-- [SPARQLthon](/SPARQLthon) 月一回開催
-- [NBDC/DBCLS BioHackathon](/BioHackathon) 国際版, 年一回開催
-- [国内版BH](/BioHackathonJP) 年一回開催
-- [RDF講習会](/RDFlecture) 年一回開催
+- [SPARQLthon](SPARQLthon) 月一回開催
+- [NBDC/DBCLS BioHackathon](BioHackathon) 国際版, 年一回開催
+- [国内版BH](BioHackathonJP) 年一回開催
+- [RDF講習会](RDFlecture) 年一回開催
 
